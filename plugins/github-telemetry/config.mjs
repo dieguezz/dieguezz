@@ -3,6 +3,8 @@
 export const PROFILE_CONFIG = {
   username: 'dieguezz',
   timeZone: 'Europe/Madrid',
+  // External-organization merged PRs not visible to a personal-owner Fine-Grained PAT (github_pat_*)
+  externalOrgMergedPRs: 1074,
   excludedLanguages: new Set([
     'HTML',
     'CSS',

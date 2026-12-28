@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Check GH_STATS_TOKEN availability
         id: check_token

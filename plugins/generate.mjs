@@ -46,6 +46,7 @@ const loadRawGraphQLData = async () => {
   return fetchGitHubGraphQL({
     login: PROFILE_CONFIG.username,
     token,
+    publicToken: process.env.GITHUB_TOKEN,
   });
 };
 

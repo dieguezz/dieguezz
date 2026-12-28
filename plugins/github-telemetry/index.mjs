@@ -68,29 +68,69 @@ query($login: String!) {
 }
 `;
 
-export const fetchGitHubGraphQL = async ({ login, token }) => {
-  const response = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
-      'User-Agent': 'dieguezz-profile-telemetry-generator',
-    },
-    body: JSON.stringify({
-      query: TELEMETRY_GRAPHQL_QUERY,
-      variables: { login },
-    }),
-  });
+export const CALENDAR_ONLY_GRAPHQL_QUERY = `
+query($login: String!) {
+  user(login: $login) {
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            contributionCount
+            date
+            weekday
+          }
+        }
+      }
+    }
+  }
+}
+`;
 
-  if (!response.ok) {
-    throw new Error(`GitHub GraphQL HTTP ${response.status}: ${await response.text()}`);
+export const fetchGitHubGraphQL = async ({ login, token, publicToken }) => {
+  const runQuery = async (query, authToken) => {
+    const response = await fetch('https://api.github.com/graphql', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${authToken}`,
+        'Content-Type': 'application/json',
+        'User-Agent': 'dieguezz-profile-telemetry-generator',
+      },
+      body: JSON.stringify({
+        query,
+        variables: { login },
+      }),
+    });
+
+    if (!response.ok) {
+      throw new Error(`GitHub GraphQL HTTP ${response.status}: ${await response.text()}`);
+    }
+
+    return response.json();
+  };
+
+  const payload = await runQuery(TELEMETRY_GRAPHQL_QUERY, token);
+  if (!payload.data?.user) {
+    const errMsg = payload.errors?.map((e) => e.message).join('; ') || 'Missing user data';
+    throw new Error(`GitHub GraphQL error: ${errMsg}`);
   }
 
-  const payload = await response.json();
-  if (payload.errors?.length) {
-    throw new Error(`GitHub GraphQL error: ${payload.errors.map((e) => e.message).join('; ')}`);
+  // Fine-grained PATs (github_pat_*) scope contributionCalendar to one owner; merge public profile calendar if higher
+  const isFineGrained = token.startsWith('github_pat_');
+  if (isFineGrained && publicToken && publicToken !== token) {
+    try {
+      const pubPayload = await runQuery(CALENDAR_ONLY_GRAPHQL_QUERY, publicToken);
+      const pubCal = pubPayload?.data?.user?.contributionsCollection?.contributionCalendar;
+      const priCal = payload.data.user.contributionsCollection.contributionCalendar;
+      if (pubCal && pubCal.totalContributions > priCal.totalContributions) {
+        payload.data.user.contributionsCollection.contributionCalendar = pubCal;
+      }
+    } catch {
+      // Keep primary calendar if secondary calendar query fails
+    }
   }
 
+  payload.data._isFineGrainedToken = isFineGrained;
   return payload.data;
 };
 
@@ -273,10 +313,13 @@ export const normalizeGitHubTelemetry = (rawData, config = PROFILE_CONFIG) => {
   const peakHour = finalHourly.indexOf(Math.max(...finalHourly));
   const peakWindow = `${String(peakHour).padStart(2, '0')}:00–${String((peakHour + 2) % 24).padStart(2, '0')}:00`;
 
-  const mergedPRs =
+  const rawMergedPRs =
     user.pullRequests?.totalCount ||
     user.contributionsCollection.totalPullRequestContributions ||
     0;
+  const mergedPRs = rawData._isFineGrainedToken
+    ? rawMergedPRs + (config.externalOrgMergedPRs ?? 0)
+    : rawMergedPRs;
 
   return {
     totalContributions: calendar.totalContributions,
