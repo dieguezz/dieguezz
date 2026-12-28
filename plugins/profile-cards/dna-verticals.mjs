@@ -119,7 +119,7 @@ export const renderDnaVerticalsCard = ({ p, data, config = PROFILE_CONFIG }) => 
     height,
     uid,
     title: 'Engineering DNA & Architecture Verticals',
-    subtitle: 'Lenguajes reales en GitHub y stack completo por verticales · ● Exploring frontier',
+    subtitle: 'Real GitHub language distribution, 10-month momentum & full-stack domain verticals',
     badgeText: 'Core + Exploring ●',
   });
 

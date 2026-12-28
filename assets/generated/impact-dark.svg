@@ -26,7 +26,7 @@
   
       <g transform="translate(28, 34)">
         <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" letter-spacing="-0.02em" fill="#F3F5FC">Impact &amp; Product Scale</text>
-        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9AA5CE">Alcance real en producción a través de productos propios, liderazgo técnico y equipos</text>
+        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9AA5CE">Real-world production reach across co-founded ventures, technical leadership &amp; teams</text>
       </g>
       <g transform="translate(640.7, 20)">
               <rect x="0" y="0" width="191.3" height="24" rx="12" fill="#151A2E" stroke="#232A45" stroke-width="1"/>
@@ -45,8 +45,8 @@
            </g>
             <text x="36" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#F3F5FC">+10M users</text>
             <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#B57BFF">etereo.io · Co-founder</text>
-            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Alcance acumulado real</text>
-            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">en productos del equipo</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Combined reach across</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">products built by team</text>
           </g>
         </g>
       
@@ -58,8 +58,8 @@
            </circle>
             <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#F3F5FC">3M+ users</text>
             <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#38BDF8">Mi Pepephone · Lead RN</text>
-            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">App móvil construida</text>
-            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">desde cero en producción</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Flagship mobile app built</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">from scratch at scale</text>
           </g>
         </g>
       
@@ -71,8 +71,8 @@
            </circle>
             <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#F3F5FC">Telco Scale</text>
             <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#F472B6">Yoigo · Full-Stack FE</text>
-            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">E-commerce crítico de</text>
-            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">alto tráfico y conversión</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Mission-critical telco</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">e-commerce for millions</text>
           </g>
         </g>
       
@@ -84,8 +84,8 @@
            </circle>
             <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#F3F5FC">+15 Years</text>
             <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#34D399">PhD Philosophy · Physics</text>
-            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Rigor analítico y formal</text>
-            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">aplicado a la arquitectura</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">Formal analytical rigor</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#9AA5CE">applied to architecture</text>
           </g>
         </g>
       

@@ -34,7 +34,7 @@
   
       <g transform="translate(28, 34)">
         <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" letter-spacing="-0.02em" fill="#0E1528">Engineering DNA &amp; Architecture Verticals</text>
-        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#48557A">Lenguajes reales en GitHub y stack completo por verticales · ● Exploring frontier</text>
+        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#48557A">Real GitHub language distribution, 10-month momentum &amp; full-stack domain verticals</text>
       </g>
       <g transform="translate(676.2, 20)">
               <rect x="0" y="0" width="155.8" height="24" rx="12" fill="#F0F3FA" stroke="#D8DFEE" stroke-width="1"/>
@@ -103,7 +103,7 @@
       </g>
     
       <g>
-        <text x="113" y="114" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C3AED">28%</text>
+        <text x="113" y="114" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7C3AED">29%</text>
         
         <rect x="95" y="244.0" width="36" height="7" rx="2.2" fill="#7C3AED" fill-opacity="0.55">
           
@@ -251,7 +251,7 @@
   <g transform="translate(44, 290)">
     
     <g clip-path="url(#qdna-light-ribbon-clip)">
-      <rect x="0.0" y="0" width="167.7" height="6.5" rx="3" fill="#0284C7"/><rect x="170.2" y="0" width="80.4" height="6.5" rx="3" fill="#7C3AED"/><rect x="253.2" y="0" width="17.7" height="6.5" rx="3" fill="#059669"/><rect x="273.3" y="0" width="8.9" height="6.5" rx="3" fill="#D97706"/><rect x="284.7" y="0" width="6.0" height="6.5" rx="3" fill="#EA580C"/><rect x="293.2" y="0" width="6.0" height="6.5" rx="3" fill="#DC2626"/>
+      <rect x="0.0" y="0" width="166.3" height="6.5" rx="3" fill="#0284C7"/><rect x="168.8" y="0" width="82.5" height="6.5" rx="3" fill="#7C3AED"/><rect x="253.8" y="0" width="17.4" height="6.5" rx="3" fill="#059669"/><rect x="273.6" y="0" width="8.9" height="6.5" rx="3" fill="#D97706"/><rect x="285.0" y="0" width="6.0" height="6.5" rx="3" fill="#EA580C"/><rect x="293.5" y="0" width="6.0" height="6.5" rx="3" fill="#DC2626"/>
       <rect x="-90" y="-2" width="80" height="10.5" fill="url(#qdna-light-sheen)">
         <animate attributeName="x" from="-90" to="315" dur="3.6s" repeatCount="indefinite"/>
       </rect>
@@ -264,15 +264,15 @@
           <text x="14" y="11.8" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0E1528">TypeScript</text>
           <path d="M 166.0,12.8 L 173.3,13.0 L 180.7,12.9 L 188.0,13.0 L 195.3,12.9 L 202.7,12.9 L 210.0,12.9 L 217.3,12.8 L 224.7,12.9 L 232.0,3.0" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           <circle cx="232" cy="3" r="2.1" fill="#0284C7"/>
-          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">58.2%</text>
+          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">57.7%</text>
         </g>
       
         <g transform="translate(44, 339)">
           <circle cx="4.5" cy="8" r="3.8" fill="#7C3AED"/>
           <text x="14" y="11.8" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0E1528">JavaScript</text>
-          <path d="M 166.0,13.0 L 173.3,12.6 L 180.7,11.9 L 188.0,11.6 L 195.3,11.1 L 202.7,10.7 L 210.0,10.2 L 217.3,9.6 L 224.7,9.2 L 232.0,3.0" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M 166.0,13.0 L 173.3,12.8 L 180.7,12.4 L 188.0,12.2 L 195.3,12.0 L 202.7,11.7 L 210.0,11.4 L 217.3,11.1 L 224.7,10.9 L 232.0,3.0" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           <circle cx="232" cy="3" r="2.1" fill="#7C3AED"/>
-          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">28.3%</text>
+          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">29.0%</text>
         </g>
       
         <g transform="translate(44, 366)">
@@ -280,7 +280,7 @@
           <text x="14" y="11.8" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0E1528">Go</text>
           <path d="M 166.0,3.0 L 173.3,13.0 L 180.7,12.3 L 188.0,11.6 L 195.3,10.9 L 202.7,10.3 L 210.0,9.6 L 217.3,8.9 L 224.7,8.2 L 232.0,6.7" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           <circle cx="232" cy="6.7" r="2.1" fill="#059669"/>
-          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">6.8%</text>
+          <text x="292" y="11.8" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0E1528">6.7%</text>
         </g>
       
         <g transform="translate(44, 393)">

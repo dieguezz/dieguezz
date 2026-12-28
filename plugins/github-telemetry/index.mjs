@@ -94,7 +94,7 @@ export const fetchGitHubGraphQL = async ({ login, token }) => {
   return payload.data;
 };
 
-const WEEKDAY_NAMES_ES = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+const WEEKDAY_NAMES_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 const formatBytesCompact = (bytes) => {
   if (bytes >= 1_000_000) return `${(bytes / 1_000_000).toFixed(1)} MB`;
@@ -168,7 +168,7 @@ export const normalizeGitHubTelemetry = (rawData, config = PROFILE_CONFIG) => {
     return next;
   }, Array(7).fill(0));
   const topWeekdayIdx = weekdayTotals.indexOf(Math.max(...weekdayTotals));
-  const topWeekday = WEEKDAY_NAMES_ES[topWeekdayIdx] ?? 'Mié';
+  const topWeekday = WEEKDAY_NAMES_EN[topWeekdayIdx] ?? 'Fri';
 
   // 3. Languages aggregation & 10-month momentum sparklines
   const nowMs = Date.now();

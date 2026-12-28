@@ -180,7 +180,7 @@ export const renderImpactCard = ({ p, config = PROFILE_CONFIG }) => {
     height,
     uid,
     title: 'Impact & Product Scale',
-    subtitle: 'Alcance real en producción a través de productos propios, liderazgo técnico y equipos',
+    subtitle: 'Real-world production reach across co-founded ventures, technical leadership & teams',
     badgeText: 'Production track record',
   });
 
@@ -250,7 +250,7 @@ export const renderWaveformCard = ({ p, data }) => {
     height,
     uid,
     title: 'Commit Velocity & Engineering Pulse',
-    subtitle: 'Últimos 90 días · curva de actividad con pulso luminoso e indicadores anuales',
+    subtitle: 'Last 90 days · smoothed activity curve with live pulse & annual delivery metrics',
     badgeText: '90d GitHub GraphQL',
   });
 
@@ -293,11 +293,11 @@ export const renderWaveformCard = ({ p, data }) => {
 
   const consistencyPct = Math.max(data.activeWeeksPct, data.activeDaysPct);
   const consistencyLabel =
-    data.activeWeeksPct >= data.activeDaysPct ? 'Semanas activas' : 'Consistencia anual';
+    data.activeWeeksPct >= data.activeDaysPct ? 'Active Weeks' : 'Annual Consistency';
   const streakLine =
     data.currentStreak >= 2
-      ? `${data.currentStreak}d racha (máx ${data.longestStreak}d)`
-      : `Mejor racha: ${data.longestStreak}d`;
+      ? `${data.currentStreak}d streak (best ${data.longestStreak}d)`
+      : `Best streak: ${data.longestStreak}d`;
 
   const ringCirc = 138.2;
   const ringOffset = (ringCirc * (1 - consistencyPct / 100)).toFixed(1);
@@ -352,9 +352,9 @@ export const renderWaveformCard = ({ p, data }) => {
     </circle>
   </g>
 
-  <text x="${chartX}" y="242" font-family="${MONO_STACK}" font-size="10.5" fill="${p.inkMuted}">Hace 90d</text>
-  <text x="${chartX + chartW / 2}" y="242" text-anchor="middle" font-family="${MONO_STACK}" font-size="10.5" fill="${p.inkMuted}">Hace 45d</text>
-  <text x="${chartX + chartW}" y="242" text-anchor="end" font-family="${MONO_STACK}" font-size="10.5" fill="${p.accent}">Hoy</text>
+  <text x="${chartX}" y="242" font-family="${MONO_STACK}" font-size="10.5" fill="${p.inkMuted}">90d ago</text>
+  <text x="${chartX + chartW / 2}" y="242" text-anchor="middle" font-family="${MONO_STACK}" font-size="10.5" fill="${p.inkMuted}">45d ago</text>
+  <text x="${chartX + chartW}" y="242" text-anchor="end" font-family="${MONO_STACK}" font-size="10.5" fill="${p.accent}">Today</text>
 
   <!-- KPI Modules -->
   <g transform="translate(610, 74)">
@@ -369,7 +369,7 @@ export const renderWaveformCard = ({ p, data }) => {
     ${renderQuantumPanel({ p, x: 0, y: 94, w: 106, h: 82 })}
     <text x="14" y="118" font-family="${SANS_STACK}" font-size="11.5" fill="${p.inkSecondary}">Commits (1y)</text>
     <text x="14" y="148" font-family="${MONO_STACK}" font-size="20" font-weight="700" fill="${p.ink}">${data.totalContributions.toLocaleString('en-US')}</text>
-    <text x="14" y="165" font-family="${MONO_STACK}" font-size="10" fill="${p.accent4}">actividad total</text>
+    <text x="14" y="165" font-family="${MONO_STACK}" font-size="10" fill="${p.accent4}">total activity</text>
 
     ${renderQuantumPanel({ p, x: 116, y: 94, w: 106, h: 82 })}
     <text x="130" y="118" font-family="${SANS_STACK}" font-size="11.5" fill="${p.inkSecondary}">PRs Merged</text>
@@ -453,7 +453,7 @@ export const renderChronotypeCard = ({ p, data }) => {
   <!-- Subdued 24h Micro-Bar Equalizer -->
   <g transform="translate(128, 24)">
     <text x="0" y="10" font-family="${SANS_STACK}" font-size="12" font-weight="600" fill="${p.inkSecondary}">Circadian Pulse · 24h</text>
-    <text x="331.5" y="10" text-anchor="end" font-family="${MONO_STACK}" font-size="10.2" fill="${p.inkMuted}">${data.morningPct}% mañana · ${data.afternoonPct}% tarde · ${data.nightPct}% noche</text>
+    <text x="331.5" y="10" text-anchor="end" font-family="${MONO_STACK}" font-size="10.2" fill="${p.inkMuted}">${data.morningPct}% morn · ${data.afternoonPct}% eve · ${data.nightPct}% night</text>
     <g transform="translate(0, 22)">
       ${microBars.join('')}
     </g>
@@ -467,17 +467,17 @@ export const renderChronotypeCard = ({ p, data }) => {
   <!-- Quiet Rhythm Insights (zero overlap with Waveform KPIs) -->
   ${renderQuantumPanel({ p, x: 506, y: 18, w: 326, h: 76, rx: 8 })}
   <g transform="translate(522, 42)">
-    <text x="0" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Ventana pico</text>
+    <text x="0" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Peak Window</text>
     <text x="0" y="21" font-family="${MONO_STACK}" font-size="14" font-weight="700" fill="${p.ink}">${escapeXml(data.peakWindow)}</text>
 
     <line x1="122" y1="-8" x2="122" y2="26" stroke="${p.border}" stroke-width="1"/>
 
-    <text x="138" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Día top</text>
+    <text x="138" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Top Day</text>
     <text x="138" y="21" font-family="${MONO_STACK}" font-size="14" font-weight="700" fill="${p.accent2}">${escapeXml(data.topWeekday)}</text>
 
     <line x1="210" y1="-8" x2="210" y2="26" stroke="${p.border}" stroke-width="1"/>
 
-    <text x="226" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Zona</text>
+    <text x="226" y="0" font-family="${MONO_STACK}" font-size="10" fill="${p.inkMuted}">Zone</text>
     <text x="226" y="21" font-family="${MONO_STACK}" font-size="14" font-weight="700" fill="${p.accent}">Madrid</text>
   </g>
 </svg>`;
