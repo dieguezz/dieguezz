@@ -21,21 +21,35 @@ concurrency:
 jobs:
   generate-svgs:
     runs-on: ubuntu-latest
+    env:
+      GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
     steps:
+      - name: Check GH_STATS_TOKEN availability
+        id: check_token
+        run: |
+          if [ -z "$GH_STATS_TOKEN" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Skipping automated SVG overwrite because GH_STATS_TOKEN secret is not set yet (prevents replacing full private+org PR/language stats with public-only GITHUB_TOKEN stats)."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout repository
+        if: steps.check_token.outputs.enabled == 'true'
         uses: actions/checkout@v4
 
       - name: Setup Node.js 22
+        if: steps.check_token.outputs.enabled == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Generate Light & Dark Quantum Telemetry SVGs
-        env:
-          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        if: steps.check_token.outputs.enabled == 'true'
         run: node plugins/generate.mjs
 
       - name: Commit updated SVGs if changed
+        if: steps.check_token.outputs.enabled == 'true'
         run: |
           if [ -n "$(git status --porcelain assets/generated)" ]; then
             git config user.name "github-actions[bot]"
