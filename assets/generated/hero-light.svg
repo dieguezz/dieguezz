@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="224" viewBox="0 0 860 224" fill="none">
+  <defs>
+    
+    <clipPath id="qhero-light-clip"><rect x="1" y="1" width="858" height="222" rx="12"/></clipPath>
+    <pattern id="qhero-light-grid" width="40" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 32" fill="none" stroke="#3B4A75" stroke-opacity="0.07" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="qhero-light-glow" cx="85%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.032"/>
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0"/>
+    </radialGradient>
+  
+    <clipPath id="qhero-light-roles-clip">
+      <rect x="0" y="-18" width="475" height="28"/>
+    </clipPath>
+    <radialGradient id="qhero-light-core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="qhero-light-wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0.1"/>
+    </linearGradient>
+    <style>
+      .qhero-light-slot { opacity: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 550; fill: #7C3AED; }
+      .qhero-light-s1 { animation: qhero-light-k1 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; opacity: 1; }
+      .qhero-light-s2 { animation: qhero-light-k2 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .qhero-light-s3 { animation: qhero-light-k3 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .qhero-light-s4 { animation: qhero-light-k4 12s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      @keyframes qhero-light-k1 {
+        0%, 21% { opacity: 1; transform: translateY(0); }
+        25%, 95% { opacity: 0; transform: translateY(-14px); }
+        95.1% { opacity: 0; transform: translateY(14px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes qhero-light-k2 {
+        0%, 21% { opacity: 0; transform: translateY(14px); }
+        25%, 46% { opacity: 1; transform: translateY(0); }
+        50%, 100% { opacity: 0; transform: translateY(-14px); }
+      }
+      @keyframes qhero-light-k3 {
+        0%, 46% { opacity: 0; transform: translateY(14px); }
+        50%, 71% { opacity: 1; transform: translateY(0); }
+        75%, 100% { opacity: 0; transform: translateY(-14px); }
+      }
+      @keyframes qhero-light-k4 {
+        0%, 71% { opacity: 0; transform: translateY(14px); }
+        75%, 96% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-14px); }
+      }
+      .qhero-light-wave {
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation: qhero-light-draw 1.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      @keyframes qhero-light-draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .qhero-light-s1 { animation: none; opacity: 1; }
+        .qhero-light-s2, .qhero-light-s3, .qhero-light-s4 { animation: none; opacity: 0; }
+        .qhero-light-wave { animation: none; stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  
+    <g clip-path="url(#qhero-light-clip)">
+      <rect x="1" y="1" width="858" height="222" fill="#FAFBFD"/>
+      <rect x="1" y="1" width="858" height="222" fill="url(#qhero-light-grid)"/>
+      <rect x="1" y="1" width="858" height="222" fill="url(#qhero-light-glow)"/>
+      <path d="M 57,56 H 63 M 60,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 57,120 H 63 M 60,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 57,184 H 63 M 60,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,56 H 143 M 140,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,120 H 143 M 140,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,184 H 143 M 140,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,56 H 223 M 220,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,120 H 223 M 220,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,184 H 223 M 220,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,56 H 303 M 300,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,120 H 303 M 300,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,184 H 303 M 300,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,56 H 383 M 380,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,120 H 383 M 380,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,184 H 383 M 380,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,56 H 463 M 460,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,120 H 463 M 460,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,184 H 463 M 460,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,56 H 543 M 540,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,120 H 543 M 540,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,184 H 543 M 540,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,56 H 623 M 620,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,120 H 623 M 620,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,184 H 623 M 620,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,56 H 703 M 700,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,120 H 703 M 700,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,184 H 703 M 700,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,56 H 783 M 780,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,120 H 783 M 780,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,184 H 783 M 780,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="690" y1="1" x2="690" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="698" y1="1" x2="698" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="706" y1="1" x2="706" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="714" y1="1" x2="714" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="722" y1="1" x2="722" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="730" y1="1" x2="730" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="738" y1="1" x2="738" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="746" y1="1" x2="746" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="754" y1="1" x2="754" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="762" y1="1" x2="762" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="770" y1="1" x2="770" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="778" y1="1" x2="778" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="786" y1="1" x2="786" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="794" y1="1" x2="794" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="802" y1="1" x2="802" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="810" y1="1" x2="810" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="818" y1="1" x2="818" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="826" y1="1" x2="826" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/>
+    </g>
+    <rect x="1" y="1" width="858" height="222" rx="12" fill="none" stroke="#D8DFEE" stroke-width="1.2"/>
+  
+
+  <!-- Harmonic & Orbital Physics Instrument -->
+  <g clip-path="url(#qhero-light-clip)">
+    <circle cx="676" cy="112" r="96" fill="url(#qhero-light-core)"/>
+    <line x1="510" y1="112" x2="834" y2="112" stroke="#B7C3DF" stroke-width="0.8" stroke-dasharray="3 4" stroke-opacity="0.6"/>
+
+    <path d="M 510.0,112.0 L 516.0,112.4 L 522.0,112.1 L 528.0,111.1 L 534.0,109.4 L 540.0,107.4 L 546.0,105.2 L 552.0,103.4 L 558.0,102.2 L 564.0,101.9 L 570.0,102.8 L 576.0,104.9 L 582.0,108.2 L 588.0,112.3 L 594.0,117.0 L 600.0,121.7 L 606.0,125.9 L 612.0,129.2 L 618.0,131.1 L 624.0,131.3 L 630.0,129.8 L 636.0,126.6 L 642.0,121.9 L 648.0,116.1 L 654.0,109.8 L 660.0,103.6 L 666.0,98.1 L 672.0,93.8 L 678.0,91.0 L 684.0,90.2 L 690.0,91.3 L 696.0,94.1 L 702.0,98.5 L 708.0,103.8 L 714.0,109.7 L 720.0,115.5 L 726.0,120.6 L 732.0,124.6 L 738.0,127.2 L 744.0,128.2 L 750.0,127.7 L 756.0,125.9 L 762.0,123.0 L 768.0,119.5 L 774.0,115.8 L 780.0,112.4 L 786.0,109.6 L 792.0,107.6 L 798.0,106.7 L 804.0,106.6 L 810.0,107.4 L 816.0,108.6 L 822.0,110.1 L 828.0,111.4" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1.2" fill="none"/>
+    <path d="M 510.0,112.0 L 516.0,113.8 L 522.0,115.6 L 528.0,116.9 L 534.0,117.7 L 540.0,117.6 L 546.0,116.5 L 552.0,114.5 L 558.0,111.6 L 564.0,107.9 L 570.0,103.8 L 576.0,99.5 L 582.0,95.5 L 588.0,92.1 L 594.0,89.5 L 600.0,88.3 L 606.0,88.4 L 612.0,90.1 L 618.0,93.3 L 624.0,97.8 L 630.0,103.6 L 636.0,110.1 L 642.0,117.0 L 648.0,123.8 L 654.0,130.2 L 660.0,135.6 L 666.0,139.7 L 672.0,142.2 L 678.0,142.9 L 684.0,141.9 L 690.0,139.2 L 696.0,134.9 L 702.0,129.5 L 708.0,123.2 L 714.0,116.6 L 720.0,110.1 L 726.0,104.0 L 732.0,98.8 L 738.0,94.8 L 744.0,92.2 L 750.0,91.0 L 756.0,91.2 L 762.0,92.6 L 768.0,95.1 L 774.0,98.4 L 780.0,102.0 L 786.0,105.6 L 792.0,109.0 L 798.0,111.7 L 804.0,113.7 L 810.0,114.8 L 816.0,115.0 L 822.0,114.4 L 828.0,113.1" stroke="#DB2777" stroke-opacity="0.42" stroke-width="1.35" fill="none"/>
+    <path class="qhero-light-wave" pathLength="1" d="M 510.0,112.0 L 516.0,112.9 L 522.0,114.6 L 528.0,116.9 L 534.0,119.6 L 540.0,122.7 L 546.0,125.7 L 552.0,128.6 L 558.0,130.9 L 564.0,132.7 L 570.0,133.5 L 576.0,133.3 L 582.0,132.1 L 588.0,129.7 L 594.0,126.3 L 600.0,121.8 L 606.0,116.4 L 612.0,110.5 L 618.0,104.1 L 624.0,97.5 L 630.0,91.1 L 636.0,85.1 L 642.0,79.9 L 648.0,75.6 L 654.0,72.4 L 660.0,70.6 L 666.0,70.1 L 672.0,71.1 L 678.0,73.5 L 684.0,77.2 L 690.0,82.0 L 696.0,87.7 L 702.0,94.1 L 708.0,100.8 L 714.0,107.7 L 720.0,114.4 L 726.0,120.5 L 732.0,126.0 L 738.0,130.6 L 744.0,134.0 L 750.0,136.4 L 756.0,137.5 L 762.0,137.5 L 768.0,136.4 L 774.0,134.5 L 780.0,131.8 L 786.0,128.6 L 792.0,125.2 L 798.0,121.8 L 804.0,118.6 L 810.0,115.8 L 816.0,113.7 L 822.0,112.4 L 828.0,111.9" stroke="url(#qhero-light-wave-grad)" stroke-width="2" fill="none"/>
+
+    <g transform="rotate(-18 676 112)">
+      <path d="M 556,112 A 120,44 0 1,1 796,112 A 120,44 0 1,1 556,112" stroke="#B7C3DF" stroke-opacity="0.65" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+      <circle r="4.2" fill="#7C3AED">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 556,112 A 120,44 0 1,1 796,112 A 120,44 0 1,1 556,112"/>
+      </circle>
+      <circle r="9" fill="#7C3AED" fill-opacity="0.24">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 556,112 A 120,44 0 1,1 796,112 A 120,44 0 1,1 556,112"/>
+      </circle>
+    </g>
+
+    <g transform="rotate(22 676 112)">
+      <path d="M 588,112 A 88,32 0 1,0 764,112 A 88,32 0 1,0 588,112" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1" fill="none"/>
+      <circle r="3.2" fill="#0284C7">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 588,112 A 88,32 0 1,0 764,112 A 88,32 0 1,0 588,112"/>
+      </circle>
+    </g>
+
+    <circle cx="676" cy="112" r="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+    <circle cx="676" cy="112" r="4.5" fill="#7C3AED">
+      <animate attributeName="r" values="4;5.5;4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Editorial Identity -->
+  <g transform="translate(34, 40)">
+    <rect x="0" y="0" width="194" height="24" rx="12" fill="#F0F3FA" stroke="#D8DFEE" stroke-width="1"/>
+    <circle cx="13" cy="12" r="3.5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="15.5" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#48557A">dieguezz · active build</text>
+
+    <text x="0" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="750" letter-spacing="-0.03em" fill="#0E1528">Diego · Software Engineer</text>
+
+    <g transform="translate(0, 94)" clip-path="url(#qhero-light-roles-clip)">
+      <text class="qhero-light-slot qhero-light-s1" x="0" y="0">Co-founder &amp; Product Architect · etereo.io (+10M users)</text>
+      <text class="qhero-light-slot qhero-light-s2" x="0" y="0">Lead React Native Engineer · Mi Pepephone (3M+ users)</text>
+      <text class="qhero-light-slot qhero-light-s3" x="0" y="0">TypeScript, Nx Monorepos, Go &amp; Distributed Systems</text>
+      <text class="qhero-light-slot qhero-light-s4" x="0" y="0">Security, Zero-Trust &amp; Strategic Thinking</text>
+    </g>
+
+    <line x1="0" y1="118" x2="436" y2="118" stroke="#D8DFEE" stroke-width="1"/>
+
+    <g transform="translate(0, 134)">
+      <rect x="0" y="0" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+      <text x="12" y="16.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="550" fill="#0E1528">+15 yrs in Tech</text>
+
+      <rect x="126" y="0" width="132" height="26" rx="6" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+      <text x="138" y="16.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="550" fill="#48557A">PhD in Philosophy</text>
+
+      <rect x="266" y="0" width="124" height="26" rx="6" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+      <text x="278" y="16.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="550" fill="#48557A">Studying Physics</text>
+
+      <rect x="398" y="0" width="76" height="26" rx="6" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+      <path d="M 412,18 H 420 M 414,18 L 415,12 L 413,10 L 416,7 L 419,9 L 418,13 L 419,18" stroke="#7C3AED" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="426" y="16.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="550" fill="#48557A">Chess</text>
+    </g>
+  </g>
+</svg>

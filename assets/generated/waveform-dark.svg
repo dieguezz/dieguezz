@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" fill="none">
+  <defs>
+    
+    <clipPath id="qwave-dark-clip"><rect x="1" y="1" width="858" height="276" rx="12"/></clipPath>
+    <pattern id="qwave-dark-grid" width="40" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 32" fill="none" stroke="#7C89B8" stroke-opacity="0.08" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="qwave-dark-glow" cx="85%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#B57BFF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.063"/>
+      <stop offset="100%" stop-color="#090B13" stop-opacity="0"/>
+    </radialGradient>
+  
+    <linearGradient id="qwave-dark-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B57BFF" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#B57BFF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="qwave-dark-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#B57BFF"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <style>
+      .qwave-dark-line {
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation: qwave-dark-reveal 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .qwave-dark-fill {
+        opacity: 0;
+        animation: qwave-dark-fade 0.9s ease-out 0.25s forwards;
+      }
+      @keyframes qwave-dark-reveal { to { stroke-dashoffset: 0; } }
+      @keyframes qwave-dark-fade { to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .qwave-dark-line { animation: none; stroke-dashoffset: 0; }
+        .qwave-dark-fill { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  
+    <g clip-path="url(#qwave-dark-clip)">
+      <rect x="1" y="1" width="858" height="276" fill="#090B13"/>
+      <rect x="1" y="1" width="858" height="276" fill="url(#qwave-dark-grid)"/>
+      <rect x="1" y="1" width="858" height="276" fill="url(#qwave-dark-glow)"/>
+      <path d="M 57,56 H 63 M 60,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 57,120 H 63 M 60,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 57,184 H 63 M 60,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 57,248 H 63 M 60,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 137,56 H 143 M 140,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 137,120 H 143 M 140,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 137,184 H 143 M 140,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 137,248 H 143 M 140,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 217,56 H 223 M 220,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 217,120 H 223 M 220,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 217,184 H 223 M 220,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 217,248 H 223 M 220,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 297,56 H 303 M 300,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 297,120 H 303 M 300,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 297,184 H 303 M 300,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 297,248 H 303 M 300,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 377,56 H 383 M 380,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 377,120 H 383 M 380,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 377,184 H 383 M 380,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 377,248 H 383 M 380,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 457,56 H 463 M 460,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 457,120 H 463 M 460,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 457,184 H 463 M 460,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 457,248 H 463 M 460,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 537,56 H 543 M 540,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 537,120 H 543 M 540,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 537,184 H 543 M 540,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 537,248 H 543 M 540,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 617,56 H 623 M 620,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 617,120 H 623 M 620,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 617,184 H 623 M 620,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 617,248 H 623 M 620,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 697,56 H 703 M 700,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 697,120 H 703 M 700,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 697,184 H 703 M 700,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 697,248 H 703 M 700,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 777,56 H 783 M 780,53 V 59" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 777,120 H 783 M 780,117 V 123" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 777,184 H 783 M 780,181 V 187" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/><path d="M 777,248 H 783 M 780,245 V 251" stroke="#7C89B8" stroke-opacity="0.18" stroke-width="1"/>
+      <line x1="690" y1="1" x2="690" y2="8" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="698" y1="1" x2="698" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="706" y1="1" x2="706" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="714" y1="1" x2="714" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="722" y1="1" x2="722" y2="8" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="730" y1="1" x2="730" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="738" y1="1" x2="738" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="746" y1="1" x2="746" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="754" y1="1" x2="754" y2="8" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="762" y1="1" x2="762" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="770" y1="1" x2="770" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="778" y1="1" x2="778" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="786" y1="1" x2="786" y2="8" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="794" y1="1" x2="794" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="802" y1="1" x2="802" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="810" y1="1" x2="810" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="818" y1="1" x2="818" y2="8" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/><line x1="826" y1="1" x2="826" y2="5" stroke="#353F66" stroke-width="1" stroke-opacity="0.65"/>
+    </g>
+    <rect x="1" y="1" width="858" height="276" rx="12" fill="none" stroke="#232A45" stroke-width="1.2"/>
+  
+  
+      <g transform="translate(28, 34)">
+        <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" letter-spacing="-0.02em" fill="#F3F5FC">Commit Velocity &amp; Engineering Pulse</text>
+        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9AA5CE">Últimos 90 días · curva de actividad con pulso luminoso e indicadores anuales</text>
+      </g>
+      <g transform="translate(676.2, 20)">
+              <rect x="0" y="0" width="155.8" height="24" rx="12" fill="#151A2E" stroke="#232A45" stroke-width="1"/>
+              <circle cx="13" cy="12" r="3.2" fill="#34D399">
+                <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+              </circle>
+              <text x="22" y="15.5" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#9AA5CE">90d GitHub GraphQL</text>
+            </g>
+    
+
+  <rect x="26" y="74" width="570" height="176" rx="9" fill="#101423" stroke="#232A45" stroke-width="1"/>
+  <line x1="36" y1="201.0" x2="584" y2="201.0" stroke="#232A45" stroke-width="1" stroke-dasharray="3 4"/><line x1="36" y1="168.0" x2="584" y2="168.0" stroke="#232A45" stroke-width="1" stroke-dasharray="3 4"/><line x1="36" y1="135.0" x2="584" y2="135.0" stroke="#232A45" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <path class="qwave-dark-fill" d="M 36.0,221.9 C 39.1,221.7 48.6,222.7 54.9,220.8 C 61.2,218.9 67.5,210.4 73.8,210.5 C 80.1,210.6 86.4,219.6 92.7,221.5 C 99.0,223.4 105.3,221.8 111.6,221.9 C 117.9,221.9 124.2,222.3 130.5,221.9 C 136.8,221.5 143.1,219.1 149.4,219.4 C 155.7,219.7 162.0,223.6 168.3,223.6 C 174.6,223.6 180.9,220.8 187.2,219.4 C 193.5,218.0 199.8,214.3 206.1,215.1 C 212.4,215.9 218.7,223.0 225.0,224.0 C 231.3,225.0 237.6,221.8 243.9,221.2 C 250.2,220.5 256.5,219.9 262.8,220.1 C 269.1,220.3 275.4,224.9 281.7,222.2 C 288.0,219.6 294.3,203.8 300.6,204.1 C 306.9,204.4 313.1,221.5 319.4,224.0 C 325.7,226.5 332.0,219.8 338.3,219.0 C 344.6,218.3 350.9,220.4 357.2,219.4 C 363.5,218.3 369.8,225.9 376.1,212.6 C 382.4,199.4 388.7,142.2 395.0,139.8 C 401.3,137.4 407.6,186.2 413.9,198.1 C 420.2,209.9 426.5,210.4 432.8,210.9 C 439.1,211.3 445.4,203.8 451.7,200.6 C 458.0,197.3 464.3,190.6 470.6,191.3 C 476.9,192.0 483.2,202.8 489.5,204.8 C 495.8,206.8 502.1,203.4 508.4,203.4 C 514.7,203.4 521.0,206.9 527.3,204.8 C 533.6,202.7 539.9,208.1 546.2,190.6 C 552.5,173.1 558.8,97.5 565.1,100.0 C 571.4,102.5 580.9,188.2 584.0,205.9 L 584.0,234.0 L 36.0,234.0 Z" fill="url(#qwave-dark-area)"/>
+  <path class="qwave-dark-line" pathLength="1" d="M 36.0,221.9 C 39.1,221.7 48.6,222.7 54.9,220.8 C 61.2,218.9 67.5,210.4 73.8,210.5 C 80.1,210.6 86.4,219.6 92.7,221.5 C 99.0,223.4 105.3,221.8 111.6,221.9 C 117.9,221.9 124.2,222.3 130.5,221.9 C 136.8,221.5 143.1,219.1 149.4,219.4 C 155.7,219.7 162.0,223.6 168.3,223.6 C 174.6,223.6 180.9,220.8 187.2,219.4 C 193.5,218.0 199.8,214.3 206.1,215.1 C 212.4,215.9 218.7,223.0 225.0,224.0 C 231.3,225.0 237.6,221.8 243.9,221.2 C 250.2,220.5 256.5,219.9 262.8,220.1 C 269.1,220.3 275.4,224.9 281.7,222.2 C 288.0,219.6 294.3,203.8 300.6,204.1 C 306.9,204.4 313.1,221.5 319.4,224.0 C 325.7,226.5 332.0,219.8 338.3,219.0 C 344.6,218.3 350.9,220.4 357.2,219.4 C 363.5,218.3 369.8,225.9 376.1,212.6 C 382.4,199.4 388.7,142.2 395.0,139.8 C 401.3,137.4 407.6,186.2 413.9,198.1 C 420.2,209.9 426.5,210.4 432.8,210.9 C 439.1,211.3 445.4,203.8 451.7,200.6 C 458.0,197.3 464.3,190.6 470.6,191.3 C 476.9,192.0 483.2,202.8 489.5,204.8 C 495.8,206.8 502.1,203.4 508.4,203.4 C 514.7,203.4 521.0,206.9 527.3,204.8 C 533.6,202.7 539.9,208.1 546.2,190.6 C 552.5,173.1 558.8,97.5 565.1,100.0 C 571.4,102.5 580.9,188.2 584.0,205.9" stroke="url(#qwave-dark-stroke)" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+
+  <!-- Traveling Light Photon -->
+  <g>
+    <circle r="9" fill="#B57BFF" fill-opacity="0.25">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 36.0,221.9 C 39.1,221.7 48.6,222.7 54.9,220.8 C 61.2,218.9 67.5,210.4 73.8,210.5 C 80.1,210.6 86.4,219.6 92.7,221.5 C 99.0,223.4 105.3,221.8 111.6,221.9 C 117.9,221.9 124.2,222.3 130.5,221.9 C 136.8,221.5 143.1,219.1 149.4,219.4 C 155.7,219.7 162.0,223.6 168.3,223.6 C 174.6,223.6 180.9,220.8 187.2,219.4 C 193.5,218.0 199.8,214.3 206.1,215.1 C 212.4,215.9 218.7,223.0 225.0,224.0 C 231.3,225.0 237.6,221.8 243.9,221.2 C 250.2,220.5 256.5,219.9 262.8,220.1 C 269.1,220.3 275.4,224.9 281.7,222.2 C 288.0,219.6 294.3,203.8 300.6,204.1 C 306.9,204.4 313.1,221.5 319.4,224.0 C 325.7,226.5 332.0,219.8 338.3,219.0 C 344.6,218.3 350.9,220.4 357.2,219.4 C 363.5,218.3 369.8,225.9 376.1,212.6 C 382.4,199.4 388.7,142.2 395.0,139.8 C 401.3,137.4 407.6,186.2 413.9,198.1 C 420.2,209.9 426.5,210.4 432.8,210.9 C 439.1,211.3 445.4,203.8 451.7,200.6 C 458.0,197.3 464.3,190.6 470.6,191.3 C 476.9,192.0 483.2,202.8 489.5,204.8 C 495.8,206.8 502.1,203.4 508.4,203.4 C 514.7,203.4 521.0,206.9 527.3,204.8 C 533.6,202.7 539.9,208.1 546.2,190.6 C 552.5,173.1 558.8,97.5 565.1,100.0 C 571.4,102.5 580.9,188.2 584.0,205.9"/>
+    </circle>
+    <circle r="3.8" fill="#F3F5FC" stroke="#B57BFF" stroke-width="2">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 36.0,221.9 C 39.1,221.7 48.6,222.7 54.9,220.8 C 61.2,218.9 67.5,210.4 73.8,210.5 C 80.1,210.6 86.4,219.6 92.7,221.5 C 99.0,223.4 105.3,221.8 111.6,221.9 C 117.9,221.9 124.2,222.3 130.5,221.9 C 136.8,221.5 143.1,219.1 149.4,219.4 C 155.7,219.7 162.0,223.6 168.3,223.6 C 174.6,223.6 180.9,220.8 187.2,219.4 C 193.5,218.0 199.8,214.3 206.1,215.1 C 212.4,215.9 218.7,223.0 225.0,224.0 C 231.3,225.0 237.6,221.8 243.9,221.2 C 250.2,220.5 256.5,219.9 262.8,220.1 C 269.1,220.3 275.4,224.9 281.7,222.2 C 288.0,219.6 294.3,203.8 300.6,204.1 C 306.9,204.4 313.1,221.5 319.4,224.0 C 325.7,226.5 332.0,219.8 338.3,219.0 C 344.6,218.3 350.9,220.4 357.2,219.4 C 363.5,218.3 369.8,225.9 376.1,212.6 C 382.4,199.4 388.7,142.2 395.0,139.8 C 401.3,137.4 407.6,186.2 413.9,198.1 C 420.2,209.9 426.5,210.4 432.8,210.9 C 439.1,211.3 445.4,203.8 451.7,200.6 C 458.0,197.3 464.3,190.6 470.6,191.3 C 476.9,192.0 483.2,202.8 489.5,204.8 C 495.8,206.8 502.1,203.4 508.4,203.4 C 514.7,203.4 521.0,206.9 527.3,204.8 C 533.6,202.7 539.9,208.1 546.2,190.6 C 552.5,173.1 558.8,97.5 565.1,100.0 C 571.4,102.5 580.9,188.2 584.0,205.9"/>
+    </circle>
+  </g>
+
+  <text x="36" y="242" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#636E99">Hace 90d</text>
+  <text x="310" y="242" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#636E99">Hace 45d</text>
+  <text x="584" y="242" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#B57BFF">Hoy</text>
+
+  <!-- KPI Modules -->
+  <g transform="translate(610, 74)">
+    <rect x="0" y="0" width="222" height="82" rx="9" fill="#101423" stroke="#232A45" stroke-width="1"/>
+    <circle cx="38" cy="41" r="22" stroke="#14192B" stroke-width="5" fill="none"/>
+    <circle cx="38" cy="41" r="22" stroke="#B57BFF" stroke-width="5" stroke-linecap="round"
+            stroke-dasharray="138.2" stroke-dashoffset="2.8" transform="rotate(-90 38 41)" fill="none"/>
+    <text x="38" y="45" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F3F5FC">98%</text>
+    <text x="74" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F3F5FC">Semanas activas</text>
+    <text x="74" y="53" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" fill="#9AA5CE">Mejor racha: 34d</text>
+
+    <rect x="0" y="94" width="106" height="82" rx="9" fill="#101423" stroke="#232A45" stroke-width="1"/>
+    <text x="14" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9AA5CE">Commits (1y)</text>
+    <text x="14" y="148" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#F3F5FC">2,607</text>
+    <text x="14" y="165" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#34D399">actividad total</text>
+
+    <rect x="116" y="94" width="106" height="82" rx="9" fill="#101423" stroke="#232A45" stroke-width="1"/>
+    <text x="130" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9AA5CE">PRs Merged</text>
+    <text x="130" y="148" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#38BDF8">1,077</text>
+    <text x="130" y="165" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#636E99">pull requests</text>
+  </g>
+</svg>

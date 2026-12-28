@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="222" viewBox="0 0 860 222" fill="none">
+  <defs>
+    
+    <clipPath id="qimpact-light-clip"><rect x="1" y="1" width="858" height="220" rx="12"/></clipPath>
+    <pattern id="qimpact-light-grid" width="40" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 32" fill="none" stroke="#3B4A75" stroke-opacity="0.07" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="qimpact-light-glow" cx="85%" cy="12%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.032"/>
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0"/>
+    </radialGradient>
+  
+    <clipPath id="qimpact-light-cclip-0"><rect x="2" y="2" width="187" height="112" rx="8"/></clipPath><clipPath id="qimpact-light-cclip-1"><rect x="2" y="2" width="187" height="112" rx="8"/></clipPath><clipPath id="qimpact-light-cclip-2"><rect x="2" y="2" width="187" height="112" rx="8"/></clipPath><clipPath id="qimpact-light-cclip-3"><rect x="2" y="2" width="187" height="112" rx="8"/></clipPath>
+  </defs>
+  
+    <g clip-path="url(#qimpact-light-clip)">
+      <rect x="1" y="1" width="858" height="220" fill="#FAFBFD"/>
+      <rect x="1" y="1" width="858" height="220" fill="url(#qimpact-light-grid)"/>
+      <rect x="1" y="1" width="858" height="220" fill="url(#qimpact-light-glow)"/>
+      <path d="M 57,56 H 63 M 60,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 57,120 H 63 M 60,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 57,184 H 63 M 60,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,56 H 143 M 140,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,120 H 143 M 140,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 137,184 H 143 M 140,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,56 H 223 M 220,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,120 H 223 M 220,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 217,184 H 223 M 220,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,56 H 303 M 300,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,120 H 303 M 300,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 297,184 H 303 M 300,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,56 H 383 M 380,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,120 H 383 M 380,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 377,184 H 383 M 380,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,56 H 463 M 460,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,120 H 463 M 460,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 457,184 H 463 M 460,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,56 H 543 M 540,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,120 H 543 M 540,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 537,184 H 543 M 540,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,56 H 623 M 620,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,120 H 623 M 620,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 617,184 H 623 M 620,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,56 H 703 M 700,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,120 H 703 M 700,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 697,184 H 703 M 700,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,56 H 783 M 780,53 V 59" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,120 H 783 M 780,117 V 123" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/><path d="M 777,184 H 783 M 780,181 V 187" stroke="#3B4A75" stroke-opacity="0.15" stroke-width="1"/>
+      <line x1="690" y1="1" x2="690" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="698" y1="1" x2="698" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="706" y1="1" x2="706" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="714" y1="1" x2="714" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="722" y1="1" x2="722" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="730" y1="1" x2="730" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="738" y1="1" x2="738" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="746" y1="1" x2="746" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="754" y1="1" x2="754" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="762" y1="1" x2="762" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="770" y1="1" x2="770" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="778" y1="1" x2="778" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="786" y1="1" x2="786" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="794" y1="1" x2="794" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="802" y1="1" x2="802" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="810" y1="1" x2="810" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="818" y1="1" x2="818" y2="8" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/><line x1="826" y1="1" x2="826" y2="5" stroke="#B7C3DF" stroke-width="1" stroke-opacity="0.65"/>
+    </g>
+    <rect x="1" y="1" width="858" height="220" rx="12" fill="none" stroke="#D8DFEE" stroke-width="1.2"/>
+  
+  
+      <g transform="translate(28, 34)">
+        <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" letter-spacing="-0.02em" fill="#0E1528">Impact &amp; Product Scale</text>
+        <text x="0" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#48557A">Alcance real en producción a través de productos propios, liderazgo técnico y equipos</text>
+      </g>
+      <g transform="translate(640.7, 20)">
+              <rect x="0" y="0" width="191.3" height="24" rx="12" fill="#F0F3FA" stroke="#D8DFEE" stroke-width="1"/>
+              <circle cx="13" cy="12" r="3.2" fill="#059669">
+                <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+              </circle>
+              <text x="22" y="15.5" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#48557A">Production track record</text>
+            </g>
+    
+  
+        <g transform="translate(28, 80)">
+          <rect x="0" y="0" width="191" height="116" rx="9" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+          <g clip-path="url(#qimpact-light-cclip-0)">
+            <g transform="translate(14, 14) scale(0.41)">
+             <path fill="#0E1528" fill-rule="evenodd" d="M19.646 7.11c.813-.188 1.5-.5 2.188-.938.812-.562 2.312-1.625 4.562-3.624.688-.563 1.688-1.063 3.125-.438.063.063.188.125.313.188.03 0 .046.015.062.03.016.016.031.032.063.032 6.437 3.312 10.875 10.06 10.875 17.81 0 11.06-8.938 19.996-20 19.996-11 0-20-8.936-20-19.996C.833 9.609 9.02.923 19.458.173 22.52.048 21.52 1.798 21.334 2.11c-.188.25-.375.5-.563.812-.468.681-1.226 1.39-1.74 1.873-.242.226-.43.402-.51.502 0 0-1.313 1.25-.625 1.75.375.25 1.063.25 1.75.062Zm2.5 24.183c4.313 0 6.938-2 8.5-4.937.125-.25.25-.562.188-.75a.34.34 0 0 0-.188-.312l-.595-.326c-.807-.443-.885-.486-1.092-.486-.125 0-.313.062-.375.187-1.5 2.125-3.563 3.125-5.375 3.125-3.313 0-5.438-2.188-6.375-4.562l12.312-5.374c.313-.125.375-.313.375-.563 0-3.187-3.063-8.186-8.688-8.186-5 0-10.062 3-10.062 10.873 0 6.124 4.375 11.31 11.375 11.31Zm-5.812-13.748c0-2.874 1.438-5.062 3.75-5.062 1.875 0 3.313 2 3.313 4.875l-6.688 3.562c-.313-1.063-.375-2.5-.375-3.375"/>
+           </g>
+            <text x="36" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#0E1528">+10M users</text>
+            <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#7C3AED">etereo.io · Co-founder</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">Alcance acumulado real</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">en productos del equipo</text>
+          </g>
+        </g>
+      
+        <g transform="translate(232, 80)">
+          <rect x="0" y="0" width="191" height="116" rx="9" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+          <g clip-path="url(#qimpact-light-cclip-1)">
+            <circle cx="17" cy="23" r="3.8" fill="#0284C7">
+             <animate attributeName="opacity" values="1;0.4;1" dur="3.0500000000000003s" repeatCount="indefinite"/>
+           </circle>
+            <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#0E1528">3M+ users</text>
+            <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#0284C7">Mi Pepephone · Lead RN</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">App móvil construida</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">desde cero en producción</text>
+          </g>
+        </g>
+      
+        <g transform="translate(436, 80)">
+          <rect x="0" y="0" width="191" height="116" rx="9" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+          <g clip-path="url(#qimpact-light-cclip-2)">
+            <circle cx="17" cy="23" r="3.8" fill="#DB2777">
+             <animate attributeName="opacity" values="1;0.4;1" dur="3.5s" repeatCount="indefinite"/>
+           </circle>
+            <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#0E1528">Telco Scale</text>
+            <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#DB2777">Yoigo · Full-Stack FE</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">E-commerce crítico de</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">alto tráfico y conversión</text>
+          </g>
+        </g>
+      
+        <g transform="translate(640, 80)">
+          <rect x="0" y="0" width="191" height="116" rx="9" fill="#FFFFFF" stroke="#D8DFEE" stroke-width="1"/>
+          <g clip-path="url(#qimpact-light-cclip-3)">
+            <circle cx="17" cy="23" r="3.8" fill="#059669">
+             <animate attributeName="opacity" values="1;0.4;1" dur="3.95s" repeatCount="indefinite"/>
+           </circle>
+            <text x="28" y="28" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="750" letter-spacing="-0.02em" fill="#0E1528">+15 Years</text>
+            <text x="15" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#059669">PhD Philosophy · Physics</text>
+            <text x="15" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">Rigor analítico y formal</text>
+            <text x="15" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" fill="#48557A">aplicado a la arquitectura</text>
+          </g>
+        </g>
+      
+</svg>

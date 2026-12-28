@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es" data-gh-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dieguezz / README.md · Quantum Telemetry Preview</title>
+  <style>
+    :root {
+      --canvas-bg: #010409;
+      --readme-bg: #0d1117;
+      --readme-header: #161b22;
+      --readme-border: #30363d;
+      --toolbar-bg: rgba(13, 17, 23, 0.9);
+      --ink: #e6edf3;
+      --ink-muted: #8b949e;
+      --pill-bg: #161b22;
+      --pill-active: #8957e5;
+      --focus-ring: #a371f7;
+    }
+
+    html[data-gh-theme="light"] {
+      --canvas-bg: #f6f8fa;
+      --readme-bg: #ffffff;
+      --readme-header: #f6f8fa;
+      --readme-border: #d0d7de;
+      --toolbar-bg: rgba(255, 255, 255, 0.92);
+      --ink: #1f2328;
+      --ink-muted: #59636e;
+      --pill-bg: #eff2f5;
+      --pill-active: #6e40c9;
+      --focus-ring: #8250df;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--canvas-bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--toolbar-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--readme-border);
+      padding: 12px 20px;
+    }
+
+    .toolbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .title-group strong { font-size: 15px; }
+    .title-group span { font-size: 14px; color: var(--ink-muted); }
+
+    .controls { display: flex; align-items: center; gap: 10px; }
+
+    .seg-group {
+      display: inline-flex;
+      background: var(--pill-bg);
+      border: 1px solid var(--readme-border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 550;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    button:hover { color: var(--ink); }
+    button:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+    button[aria-pressed="true"] { background: var(--pill-active); color: #ffffff; }
+
+    .replay-btn {
+      background: var(--pill-bg);
+      border: 1px solid var(--readme-border);
+      color: var(--ink);
+    }
+
+    main {
+      max-width: 936px;
+      margin: 28px auto 64px;
+      padding: 0 18px;
+    }
+
+    main.is-split { max-width: 1440px; }
+
+    .readme-shell {
+      background: var(--readme-bg);
+      border: 1px solid var(--readme-border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .readme-bar {
+      background: var(--readme-header);
+      border-bottom: 1px solid var(--readme-border);
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .readme-body {
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .readme-body img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .split-col {
+      border-radius: 10px;
+      border: 1px solid var(--readme-border);
+      overflow: hidden;
+    }
+
+    .split-col.dark { background: #0d1117; border-color: #30363d; color: #e6edf3; }
+    .split-col.light { background: #ffffff; border-color: #d0d7de; color: #1f2328; }
+
+    .split-col .col-head {
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      border-bottom: 1px solid inherit;
+      opacity: 0.78;
+    }
+
+    .split-col .col-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .split-col img { width: 100%; height: auto; display: block; }
+
+    @media (max-width: 920px) {
+      .split-grid { grid-template-columns: 1fr; }
+      .readme-body { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <div class="title-group">
+        <strong>dieguezz / README.md · Versión Final Quantum Telemetry</strong>
+        <span>12 SVGs locales en assets/generated/ · Light &amp; Dark · 0 dependencias externas</span>
+      </div>
+      <div class="controls">
+        <div class="seg-group" role="group" aria-label="Tema GitHub">
+          <button type="button" data-theme="dark" data-testid="preview-dark" aria-pressed="true">GitHub Dark</button>
+          <button type="button" data-theme="light" data-testid="preview-light" aria-pressed="false">GitHub Light</button>
+          <button type="button" data-theme="split" data-testid="preview-split" aria-pressed="false">Dark vs Light</button>
+        </div>
+        <button type="button" class="replay-btn" id="replay" data-testid="preview-replay">↻ Repetir entrada</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="mount"></div>
+  </main>
+
+  <script>
+    const CARDS = [
+      { id: 'hero', alt: 'Diego · Software Engineer' },
+      { id: 'impact', alt: 'Impact and Product Scale' },
+      { id: 'waveform', alt: 'Commit Velocity and Engineering Pulse' },
+      { id: 'dna-verticals', alt: 'Engineering DNA and Architecture Verticals' },
+      { id: 'chronotype', alt: 'Circadian Coding Pulse 24h' },
+      { id: 'lets-talk', alt: "Let's Talk · Book a Meeting", href: 'https://calendar.app.google/4MNXuxpX4sYdR3zy9' },
+    ];
+
+    let theme = 'dark';
+    let bust = Date.now();
+
+    const mount = document.getElementById('mount');
+    const main = document.getElementById('main');
+
+    function renderStack(mode) {
+      return CARDS.map((c) => {
+        const img = `<img src="../assets/generated/${c.id}-${mode}.svg?t=${bust}" alt="${c.alt}" />`;
+        return c.href ? `<a href="${c.href}" target="_blank" rel="noopener noreferrer">${img}</a>` : img;
+      }).join('');
+    }
+
+    function render() {
+      document.documentElement.setAttribute('data-gh-theme', theme === 'light' ? 'light' : 'dark');
+      main.classList.toggle('is-split', theme === 'split');
+
+      if (theme === 'split') {
+        mount.innerHTML = `
+          <div class="split-grid">
+            <section class="split-col dark">
+              <div class="col-head">dieguezz / README.md · GitHub Dark (#0d1117)</div>
+              <div class="col-body">${renderStack('dark')}</div>
+            </section>
+            <section class="split-col light">
+              <div class="col-head">dieguezz / README.md · GitHub Light (#ffffff)</div>
+              <div class="col-body">${renderStack('light')}</div>
+            </section>
+          </div>
+        `;
+        return;
+      }
+
+      mount.innerHTML = `
+        <section class="readme-shell">
+          <div class="readme-bar">
+            <span>dieguezz / README.md</span>
+            <span>Quantum Telemetry (${theme})</span>
+          </div>
+          <div class="readme-body">${renderStack(theme)}</div>
+        </section>
+      `;
+    }
+
+    document.querySelectorAll('[data-theme]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        theme = btn.dataset.theme;
+        bust = Date.now();
+        document.querySelectorAll('[data-theme]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        render();
+      });
+    });
+
+    document.getElementById('replay').addEventListener('click', () => {
+      bust = Date.now();
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

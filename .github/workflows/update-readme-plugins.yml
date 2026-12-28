@@ -1,0 +1,48 @@
+name: Update Profile SVG Plugins
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'plugins/**'
+      - '.github/workflows/update-readme-plugins.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme-plugins
+  cancel-in-progress: true
+
+jobs:
+  generate-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate Light & Dark Quantum Telemetry SVGs
+        env:
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node plugins/generate.mjs
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/generated)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/generated/*.svg
+            git commit -m "chore(telemetry): update generated profile SVGs [skip ci]"
+            git push
+          else
+            echo "No SVG telemetry changes detected."
+          fi
